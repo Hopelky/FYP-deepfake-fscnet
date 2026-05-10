@@ -1,0 +1,4 @@
+split,num_images,num_videos,real_images,fake_images,real_videos,fake_videos,original_images,original_videos,Deepfakes_images,Deepfakes_videos,Face2Face_images,Face2Face_videos,FaceSwap_images,FaceSwap_videos,NeuralTextures_images,NeuralTextures_videos
+train,4173,280,2086,2087,140,140,2086,140,524,35,521,35,517,35,525,35
+val,926,62,448,478,30,32,448,30,120,8,120,8,119,8,119,8
+test,868,58,449,419,30,28,449,30,104,7,105,7,105,7,105,7
