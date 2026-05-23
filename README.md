@@ -1,5 +1,9 @@
 # Deepfake Detection MSc Dissertation Project
 <!-- 中文注释：本项目是硕士论文实验代码包，用于深度伪造检测实验。 -->
+## Acknowledgement
+This work was completed as part of the MSc Artificial Intelligence dissertation at the School of AI and Advanced Computing, Xi'an Jiaotong-Liverpool University.
+I would like to acknowledge Xi'an Jiaotong-Liverpool University and the School of AI and Advanced Computing for providing the academic environment for this dissertation project.
+I would also like to thank my supervisor, Professor Md Maruf Hasan, for his guidance, feedback, and support throughout this project.
 
 This repository contains the code and saved outputs for an MSc dissertation project on deepfake detection. The project uses FaceForensics++ c23 videos in a local experiment environment and compares spatial, frequency, dual-stream, and late-fusion detection methods.
 <!-- 中文注释：项目使用本地 FaceForensics++ c23 数据，比较空间域、频域、双流模型和后期融合方法。 -->
